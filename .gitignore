@@ -1,0 +1,33 @@
+*.iml
+.gradle
+local.properties
+.idea/
+.kotlin/
+build/
+captures/
+.externalNativeBuild
+.cxx
+.DS_Store
+*.swp
+*~
+*.bak
+
+# Android Studio / IntelliJ
+/captures/
+/.externalNativeBuild/
+/.cxx/
+*.apk
+*.ap_
+*.dex
+*.class
+bin/
+gen/
+
+# Log files
+*.log
+
+# Gradle
+.gradle/
+
+# Users Home directory (accidental creation)
+${user.home}/
